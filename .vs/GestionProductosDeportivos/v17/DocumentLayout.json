@@ -1,0 +1,437 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\productos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\productos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\categorias\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\categorias\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\categorias\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\categorias\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\categorias\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\categorias\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\categorias\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\categorias\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\categorias\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\categorias\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\productos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\productos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\migrations\\20251121223341_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:migrations\\20251121223341_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\productos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\productos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\productos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\productos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\views\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:views\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\migrations\\20251124200440_removeimagenurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:migrations\\20251124200440_removeimagenurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|c:\\users\\emman\\onedrive\\escritorio\\gestionproductosdeportivos\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF8C08E-C125-434C-B71C-A531CBEEDF06}|GestionProductosDeportivos.csproj|solutionrelative:models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{9b96d899-3214-4b6f-a8b9-182d4bc2f76f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Productos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Productos\\Edit.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T20:01:31.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAACg//////8gwBYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:30:34.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:46:15.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:46:13.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T23:13:20.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categorias\\Details.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Details.cshtml",
+              "RelativeToolTip": "Views\\Categorias\\Details.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAcwEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:20:47.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T19:40:52.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categorias\\Index.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Index.cshtml",
+              "RelativeToolTip": "Views\\Categorias\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAwvUMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:18:58.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categorias\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Categorias\\Delete.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAcwEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:21:00.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categorias\\Create.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Create.cshtml",
+              "RelativeToolTip": "Views\\Categorias\\Create.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:20:21.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categorias\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Categorias\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Categorias\\Edit.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAcwDIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:20:34.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Productos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Index.cshtml",
+              "RelativeToolTip": "Views\\Productos\\Index.cshtml",
+              "ViewState": "AgIAAFkAAAAAMzMzMzMrwGUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T22:57:41.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251121223341_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Migrations\\20251121223341_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251121223341_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Migrations\\20251121223341_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251121223341_InitialCreate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:33:42.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Productos\\Details.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Details.cshtml",
+              "RelativeToolTip": "Views\\Productos\\Details.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAcwHwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T19:56:55.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Productos\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Productos\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T19:58:28.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Productos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Views\\Productos\\Create.cshtml",
+              "RelativeToolTip": "Views\\Productos\\Create.cshtml",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAcwHMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T20:02:05.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAUwLkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-24T19:40:27.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAuwH0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:48:28.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20251124200440_RemoveImagenUrl.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Migrations\\20251124200440_RemoveImagenUrl.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251124200440_RemoveImagenUrl.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Migrations\\20251124200440_RemoveImagenUrl.cs",
+              "RelativeToolTip": "Migrations\\20251124200440_RemoveImagenUrl.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T20:04:41.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:44:56.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:43:58.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Models\\Producto.cs",
+              "RelativeToolTip": "Models\\Producto.cs",
+              "ViewState": "AgIAABIAAACAZmZmZmYmwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:26:27.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T22:29:51.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:27:50.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\emman\\OneDrive\\Escritorio\\GestionProductosDeportivos\\Models\\Categoria.cs",
+              "RelativeToolTip": "Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T22:25:42.089Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

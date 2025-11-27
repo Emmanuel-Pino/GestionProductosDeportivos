@@ -1,0 +1,69 @@
+﻿@model GestionProductosDeportivos.Models.Categoria
+
+@{
+    ViewData["Title"] = "Detalles de Categoría";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-info text-white py-4">
+                    <h2 class="mb-0 text-center">
+                        <i class="bi bi-info-circle-fill"></i> Detalles de la Categoría
+                    </h2>
+                </div>
+                <div class="card-body p-5">
+                    <div class="text-center mb-4">
+                        <div class="display-1 text-info">
+                            <i class="bi bi-tag-fill"></i>
+                        </div>
+                    </div>
+
+                    <dl class="row">
+                        <dt class="col-sm-4 text-muted">
+                            <i class="bi bi-hash"></i> ID:
+                        </dt>
+                        <dd class="col-sm-8 fw-bold">
+                            @Html.DisplayFor(model => model.Id)
+                        </dd>
+
+                        <dt class="col-sm-4 text-muted">
+                            <i class="bi bi-tag"></i> Nombre:
+                        </dt>
+                        <dd class="col-sm-8">
+                            <span class="badge bg-primary fs-5">@Html.DisplayFor(model => model.Nombre)</span>
+                        </dd>
+
+                        <dt class="col-sm-4 text-muted">
+                            <i class="bi bi-text-paragraph"></i> Descripción:
+                        </dt>
+                        <dd class="col-sm-8">
+                            @(Model.Descripcion ?? "Sin descripción")
+                        </dd>
+
+                        <dt class="col-sm-4 text-muted">
+                            <i class="bi bi-box"></i> Productos:
+                        </dt>
+                        <dd class="col-sm-8">
+                            <span class="badge bg-success">
+                                @(Model.Productos?.Count ?? 0) productos asociados
+                            </span>
+                        </dd>
+                    </dl>
+
+                    <hr class="my-4">
+
+                    <div class="d-grid gap-2">
+                        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-warning btn-lg">
+                            <i class="bi bi-pencil"></i> Editar
+                        </a>
+                        <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                            <i class="bi bi-arrow-left"></i> Volver a la lista
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

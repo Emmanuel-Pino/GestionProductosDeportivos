@@ -1,0 +1,116 @@
+﻿@model GestionProductosDeportivos.Models.Producto
+
+@{
+    ViewData["Title"] = "Crear Producto";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10 col-lg-8">
+            <div class="card shadow-lg border-0">
+                <div class="card-header text-white py-4" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <h2 class="mb-0 text-center">
+                        <i class="bi bi-plus-circle-fill"></i> Nuevo Producto Deportivo
+                    </h2>
+                    <p class="text-center mb-0 mt-2 opacity-75">Agrega un nuevo producto a tu inventario</p>
+                </div>
+                <div class="card-body p-5">
+                    <form asp-action="Create">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                        <!-- Nombre -->
+                        <div class="mb-4">
+                            <label asp-for="Nombre" class="form-label fw-bold">
+                                <i class="bi bi-box text-success"></i> Nombre del Producto
+                            </label>
+                            <input asp-for="Nombre" class="form-control form-control-lg"
+                                   placeholder="Ej: Balón de Fútbol Adidas"
+                                   autofocus />
+                            <span asp-validation-for="Nombre" class="text-danger"></span>
+                        </div>
+
+                        <!-- Descripción -->
+                        <div class="mb-4">
+                            <label asp-for="Descripcion" class="form-label fw-bold">
+                                <i class="bi bi-text-paragraph text-success"></i> Descripción
+                            </label>
+                            <textarea asp-for="Descripcion" class="form-control" rows="3"
+                                      placeholder="Describe las características del producto (opcional)..."></textarea>
+                            <span asp-validation-for="Descripcion" class="text-danger"></span>
+                            <div class="form-text">
+                                <i class="bi bi-info-circle"></i> Puedes incluir marca, material, tamaño, etc.
+                            </div>
+                        </div>
+
+                        <!-- Precio y Stock -->
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <label asp-for="Precio" class="form-label fw-bold">
+                                    <i class="bi bi-currency-dollar text-success"></i> Precio
+                                </label>
+                                <div class="input-group input-group-lg">
+                                    <span class="input-group-text bg-success text-white">
+                                        <i class="bi bi-cash"></i>
+                                    </span>
+                                    <input asp-for="Precio" class="form-control"
+                                           placeholder="0.00"
+                                           step="0.01" />
+                                </div>
+                                <span asp-validation-for="Precio" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <label asp-for="Stock" class="form-label fw-bold">
+                                    <i class="bi bi-boxes text-success"></i> Stock / Unidades
+                                </label>
+                                <div class="input-group input-group-lg">
+                                    <span class="input-group-text bg-info text-white">
+                                        <i class="bi bi-grid-3x3-gap"></i>
+                                    </span>
+                                    <input asp-for="Stock" class="form-control"
+                                           type="number"
+                                           placeholder="0" />
+                                </div>
+                                <span asp-validation-for="Stock" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Categoría -->
+                        <div class="mb-4">
+                            <label asp-for="CategoriaId" class="form-label fw-bold">
+                                <i class="bi bi-tag text-success"></i> Categoría
+                            </label>
+                            <select asp-for="CategoriaId" class="form-select form-select-lg" asp-items="ViewBag.CategoriaId">
+                                <option value="">-- Selecciona una categoría --</option>
+                            </select>
+                            <span asp-validation-for="CategoriaId" class="text-danger"></span>
+                            <div class="form-text">
+                                <i class="bi bi-lightbulb"></i>
+                                ¿No encuentras la categoría?
+                                <a asp-controller="Categorias" asp-action="Create" target="_blank">Créala aquí</a>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <!-- Botones -->
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                                <i class="bi bi-x-circle"></i> Cancelar
+                            </a>
+                            <button type="submit" class="btn btn-success btn-lg px-5">
+                                <i class="bi bi-check-circle-fill"></i> Crear Producto
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,135 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="hero-section">
+    <div class="hero-content text-center">
+        <h1 class="display-3 fw-bold mb-3">
+            
+            Gestión de Productos Deportivos
+        </h1>
+        <p class="lead mb-4">Sistema profesional para administrar tu inventario deportivo de manera eficiente</p>
+        <div class="mt-4">
+            <span class="stats-badge"><i class="bi bi-lightning-fill"></i> Rápido</span>
+            <span class="stats-badge"><i class="bi bi-shield-check"></i> Seguro</span>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-md-6 animate-fade-in animate-delay-1">
+        <div class="feature-card h-100">
+            <div class="card-body text-center p-5">
+                <div class="icon-wrapper primary">
+                    <i class="bi bi-tags-fill"></i>
+                </div>
+                <h3 class="card-title fw-bold mb-3">Categorías</h3>
+                <p class="card-text text-muted mb-4">
+                    Organiza y clasifica tus productos deportivos por categorías.
+                    Gestiona fútbol, baloncesto, natación, tenis y mucho más de forma intuitiva.
+                </p>
+                <div class="d-flex justify-content-center gap-2 mb-4">
+                    <span class="badge bg-primary">Fútbol</span>
+                    <span class="badge bg-primary">Baloncesto</span>
+                    <span class="badge bg-primary">Natación</span>
+                    <span class="badge bg-primary">+Más</span>
+                </div>
+                <a asp-controller="Categorias" asp-action="Index" class="btn btn-modern btn-primary">
+                    <i class="bi bi-arrow-right-circle me-2"></i> Gestionar Categorías
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 animate-fade-in animate-delay-2">
+        <div class="feature-card h-100">
+            <div class="card-body text-center p-5">
+                <div class="icon-wrapper success">
+                    <i class="bi bi-box-seam-fill"></i>
+                </div>
+                <h3 class="card-title fw-bold mb-3">Productos</h3>
+                <p class="card-text text-muted mb-4">
+                    Administra tu inventario completo. Agrega, edita, elimina y controla
+                    el stock de todos tus productos deportivos en tiempo real.
+                </p>
+                <div class="d-flex justify-content-center gap-3 mb-4">
+                    <div class="text-center">
+                        <div class="fw-bold text-success fs-4">100%</div>
+                        <small class="text-muted">Control</small>
+                    </div>
+                    <div class="text-center">
+                        <div class="fw-bold text-success fs-4">24/7</div>
+                        <small class="text-muted">Acceso</small>
+                    </div>
+                    <div class="text-center">
+                        <div class="fw-bold text-success fs-4">∞</div>
+                        <small class="text-muted">Productos</small>
+                    </div>
+                </div>
+                <a asp-controller="Productos" asp-action="Index" class="btn btn-modern btn-success">
+                    <i class="bi bi-arrow-right-circle me-2"></i> Ver Productos
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h3 class="text-center fw-bold mb-4 animate-fade-in animate-delay-3">
+    <i class="bi bi-stars text-warning"></i> Características Principales
+</h3>
+
+<div class="row g-4 animate-fade-in animate-delay-3">
+    <div class="col-md-4">
+        <div class="benefit-card">
+            <div class="card-body text-center p-4">
+                <div class="benefit-icon">
+                    <i class="bi bi-search text-info" style="font-size: 2.5rem;"></i>
+                </div>
+                <h5 class="fw-bold mb-2">Búsqueda Inteligente</h5>
+                <p class="text-muted small mb-0">Encuentra productos al instante con filtros avanzados y búsqueda en tiempo real</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="benefit-card">
+            <div class="card-body text-center p-4">
+                <div class="benefit-icon">
+                    <i class="bi bi-bar-chart-fill text-warning" style="font-size: 2.5rem;"></i>
+                </div>
+                <h5 class="fw-bold mb-2">Control de Stock</h5>
+                <p class="text-muted small mb-0">Monitorea tu inventario en tiempo real con alertas y estadísticas detalladas</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="benefit-card">
+            <div class="card-body text-center p-4">
+                <div class="benefit-icon">
+                    <i class="bi bi-lightning-fill text-danger" style="font-size: 2.5rem;"></i>
+                </div>
+                <h5 class="fw-bold mb-2">Rápido y Eficiente</h5>
+                <p class="text-muted small mb-0">Interfaz moderna, intuitiva y optimizada para máxima productividad</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="text-center mt-5 p-4 animate-fade-in animate-delay-3">
+    <p class="text-muted mb-2">
+        <i class="bi bi-info-circle me-2"></i>
+        ¿Necesitas ayuda? Consulta nuestra documentación o contáctanos
+    </p>
+    <div class="d-flex justify-content-center gap-3">
+        <a href="#" class="text-decoration-none">
+            <i class="bi bi-book me-1"></i> Documentación
+        </a>
+        <a href="#" class="text-decoration-none">
+            <i class="bi bi-headset me-1"></i> Soporte
+        </a>
+        <a href="#" class="text-decoration-none">
+            <i class="bi bi-chat-dots me-1"></i> Contacto
+        </a>
+    </div>
+</div>
